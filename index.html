@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Bento grid</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+      }
+      .container {
+        display: grid;
+        background-color: whitesmoke;
+        width: 1000px;
+        height: 800px;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(10, 1fr);
+        gap: 14px;
+      }
+      .box1 {
+        background-color: hsl(31, 66%, 93%);
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 1/6;
+        border-radius: 10px;
+      }
+      .box2 {
+        background-color: hsl(39, 100%, 71%);
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 6/11;
+        border-radius: 10px;
+      }
+      .box3 {
+        background-color: hsl(256, 67%, 59%);
+        display: grid;
+        grid-column: 2/4;
+        grid-row: 1/5;
+        border-radius: 10px;
+      }
+      .box4 {
+        background-color: white;
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 5/8;
+        border-radius: 10px;
+      }
+      .box5 {
+        background-color: hsl(39, 100%, 71%);
+        display: grid;
+        grid-column: 3/4;
+        grid-row: 5/8;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .box6 {
+        background-color: white;
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 8/11;
+        border-radius: 10px;
+      }
+      .box7 {
+        background-color: hsl(254, 88%, 90%);
+        display: grid;
+        grid-column: 4/5;
+        grid-row: 1/8;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .box8 {
+        background-color: hsl(256, 67%, 59%);
+        display: grid;
+        grid-column: 3/5;
+        grid-row: 8/11;
+        border-radius: 10px;
+      }
+      .box1 h1 {
+        padding-left: 20px;
+        padding-top: 50px;
+      }
+      .box1 img {
+        width: 150px;
+        padding-left: 20px;
+        padding-bottom: 70px;
+      }
+      .box1 em {
+        color: hsl(256, 67%, 59%);
+      }
+      .box2 h1 {
+        padding-left: 20px;
+      }
+      .box2 img {
+        width: 200px;
+        padding-left: 20px;
+      }
+      .box3 h1 {
+        color: white;
+        padding-left: 120px;
+        padding-top: 30px;
+      }
+      .box3 b {
+        color: hsl(39, 100%, 71%);
+      }
+      .box3 em {
+        padding-left: 20px;
+      }
+      .box3 img {
+        width: 250px;
+        padding-left: 110px;
+        padding-bottom: 100px;
+      }
+      .box4 img {
+        width: 250px;
+        padding-left: 50px;
+      }
+      .box4 h1 {
+        padding-left: 10px;
+      }
+      .box6 img {
+        width: 150px;
+        padding-left: 40px;
+      }
+      .box6 p {
+        padding-left: 40px;
+      }
+      .box6 h1 {
+        padding-left: 40px;
+      }
+      .box5 img {
+        width: 150px;
+        padding-left: 40px;
+      }
+      .box5 h1 {
+        font-size: 28px;
+        padding-left: 40px;
+      }
+      .box7 img {
+        width: 300px;
+        padding-left: 40px;
+      }
+      .box7 p {
+        padding-left: 30px;
+        padding-bottom: 40px;
+      }
+      .box7 h1 {
+        padding-left: 30px;
+      }
+      .box8 h1 {
+        padding-top: 30px;
+        color: white;
+      }
+      .box8 img {
+        padding-left: 30px;
+        width: 180px;
+        height: 180px;
+        padding-top: 30px;
+      }
+      .flex {
+        display: flex;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box1">
+        <h1>
+          Create and<br />
+          schedule <br />
+          content <br />
+          <em>quicker.</em>
+        </h1>
+        <img src="assets/images/illustration-create-post.webp" />
+      </div>
+      <div class="box2">
+        <h1>
+          Write your <br />
+          content <br />
+          using AI.
+        </h1>
+        <img src="assets/images/illustration-ai-content.webp" />
+      </div>
+      <div class="box3">
+        <h1>
+          Social Media <b>10x </b><br />
+          <em>Faster</em> with AI
+        </h1>
+        <img src="assets/images/illustration-five-stars.webp" />
+      </div>
+      <div class="box4">
+        <img src="assets/images/illustration-multiple-platforms.webp" />
+        <h1>
+          Manage<br />
+          multiple <br />accounts and<br />
+          platforms.
+        </h1>
+      </div>
+      <div class="box5">
+        <h1>
+          Maintain a<br />
+          consistent<br />posting<br />
+          schedule.
+        </h1>
+        <img src="assets/images/illustration-consistent-schedule.webp" />
+      </div>
+      <div class="box6">
+        <h1>>56%</h1>
+        <p>faster audience growth</p>
+        <img src="assets/images/illustration-audience-growth.webp" />
+      </div>
+      <div class="box7">
+        <h1>
+          Schedule to<br />
+          social media.
+        </h1>
+        <img src="assets/images/illustration-schedule-posts.webp" />
+        <p>
+          Optimize post timings<br />
+          to publish content at <br />the perfect time for <br />your audience.
+        </p>
+      </div>
+      <div class="box8">
+        <div class="flex">
+          <img src="assets/images/illustration-grow-followers.webp" />
+          <h1>Grow followers <br />with non-stop <br />content.</h1>
+        </div>
+      </div>
+    </div>
+    <!--Social Media 10x Faster with AI Manage multiple accounts and platforms.
+    Maintain a consistent posting schedule. Schedule to social media. Optimize
+    post timings to publish content at the perfect time for your audience. Grow
+    followers with non-stop content. >56% faster audience growth Create and
+    schedule content quicker. Write your content using AI.-->
+  </body>
+</html>
